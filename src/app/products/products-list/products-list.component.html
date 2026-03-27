@@ -1,0 +1,14 @@
+<h1> Products </h1>
+@if(status().type === 'loading'){
+  <div> Loading products ... </div>
+}
+@if(status().type === 'error'){
+  <div> Error: {{ status().message }}</div>
+}
+@if(status().type === 'loaded'){
+  <div>
+    @for( product of ['A1', 'A1', 'A3']; track $index){
+      <strong> {{ product }}</strong>
+    }
+  </div>
+}
