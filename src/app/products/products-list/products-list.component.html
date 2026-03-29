@@ -1,5 +1,5 @@
 <h1> Products </h1>
-@if(status().type === 'loading'){
+<!-- @if(status().type === 'loading'){
   <div> Loading products ... </div>
 }
 @if(status().type === 'error'){
@@ -7,8 +7,8 @@
 }
 @if(status().type === 'loaded'){
   <div>
-    @for( product of ['A1', 'A1', 'A3']; track $index){
-      <strong> {{ product }}</strong>
+    @for( product of products() ; track $index){
+      <strong> {{ product.id  }} | {{ product.name }} | {{ product.price | currency }}</strong> <br>
     }
   </div>
-}
+} -->
