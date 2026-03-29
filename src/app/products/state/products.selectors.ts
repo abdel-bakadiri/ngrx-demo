@@ -1,7 +1,7 @@
 import { createFeatureSelector, createSelector } from "@ngrx/store";
 import { ProductState } from "./products.reducer";
 
-export const  selectProductsState = createFeatureSelector<ProductState>('product');
+export const  selectProductsState = createFeatureSelector<ProductState>('products');
 
 export const selectProducts = createSelector(
   selectProductsState,
